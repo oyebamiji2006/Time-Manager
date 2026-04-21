@@ -1,0 +1,16 @@
+flask==3.0.0
+flask-sqlalchemy==3.1.1
+flask-login==0.6.3
+flask-cors==4.0.0
+werkzeug==3.0.1
+python-dotenv==1.0.0
+
+# ML / NLP (install as needed)
+scikit-learn==1.4.0
+numpy==1.26.4
+pandas==2.1.4
+
+# Optional — upgrade NLP from rule-based to transformer
+# spacy==3.7.2
+# transformers==4.37.2
+# torch==2.2.0
